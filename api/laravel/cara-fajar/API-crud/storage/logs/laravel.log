@@ -1,0 +1,820 @@
+[2023-07-28 06:51:21] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 06:51:25] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 06:51:30] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 07:23:26] local.ERROR: Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\Routing\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\Routing\Router->__call()
+#2 Command line code(1): Illuminate\Support\Facades\Facade::__callStatic()
+#3 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\\Routing\\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\\Routing\\Router->__call()
+#2 Command line code(1): Illuminate\\Support\\Facades\\Facade::__callStatic()
+#3 {main}
+  thrown at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 07:23:32] local.ERROR: Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\Routing\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\Routing\Router->__call()
+#2 Command line code(1): Illuminate\Support\Facades\Facade::__callStatic()
+#3 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\\Routing\\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\\Routing\\Router->__call()
+#2 Command line code(1): Illuminate\\Support\\Facades\\Facade::__callStatic()
+#3 {main}
+  thrown at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/API-portal-berita/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:03:35] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 13:03:42] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 13:03:45] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 13:09:52] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 13:10:01] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 13:10:05] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 13:39:34] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:39:38] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:39:43] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:39:45] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:39:47] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:39:52] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:46:29] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:46:32] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:46:36] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:46:37] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:46:39] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:50:12] local.ERROR: Cannot redeclare App\Http\Controllers\PostController::show() {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Cannot redeclare App\\Http\\Controllers\\PostController::show() at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-resource/app/Http/Controllers/PostController.php:24)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:52:45] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:52:46] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:52:50] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 13:52:51] local.ERROR: Uncaught Error: Class "App\Models\PostDetail" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\PostDetail\" not found in Command line code:1
+Stack trace:
+#0 {main}
+  thrown at Command line code:1)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-28 14:23:48] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 14:23:50] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-28 14:23:53] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 00:59:33] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 00:59:36] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 00:59:40] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 01:23:06] local.ERROR: Call to undefined method Dotenv\Exception\ValidationException::withMessages() {"exception":"[object] (Error(code: 0): Call to undefined method Dotenv\\Exception\\ValidationException::withMessages() at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/app/Http/Controllers/AuthController.php:23)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): App\\Http\\Controllers\\AuthController->login()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(43): Illuminate\\Routing\\Controller->callAction()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Route.php(260): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Route.php(205): Illuminate\\Routing\\Route->runController()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(799): Illuminate\\Routing\\Route->run()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(159): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(135): Illuminate\\Routing\\Middleware\\ThrottleRequests->handleRequest()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(87): Illuminate\\Routing\\Middleware\\ThrottleRequests->handleRequestUsingNamedLimiter()
+#11 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#12 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#13 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate\\Pipeline\\Pipeline->then()
+#14 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(777): Illuminate\\Routing\\Router->runRouteWithinStack()
+#15 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(741): Illuminate\\Routing\\Router->runRoute()
+#16 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(730): Illuminate\\Routing\\Router->dispatchToRoute()
+#17 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\\Routing\\Router->dispatch()
+#18 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#19 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#20 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#21 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle()
+#22 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#23 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#24 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle()
+#25 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#26 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#27 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(86): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#28 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle()
+#29 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#30 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\HandleCors->handle()
+#31 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#32 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\TrustProxies->handle()
+#33 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#34 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then()
+#35 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#36 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/public/index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle()
+#37 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(16): require_once('...')
+#38 {main}
+"} 
+[2023-07-29 01:36:19] local.ERROR: Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\Routing\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\Routing\Router->__call()
+#2 Command line code(1): Illuminate\Support\Facades\Facade::__callStatic()
+#3 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\\Routing\\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\\Routing\\Router->__call()
+#2 Command line code(1): Illuminate\\Support\\Facades\\Facade::__callStatic()
+#3 {main}
+  thrown at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-29 01:36:22] local.ERROR: Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\Routing\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\Routing\Router->__call()
+#2 Command line code(1): Illuminate\Support\Facades\Facade::__callStatic()
+#3 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\\Routing\\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\\Routing\\Router->__call()
+#2 Command line code(1): Illuminate\\Support\\Facades\\Facade::__callStatic()
+#3 {main}
+  thrown at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-29 01:39:51] local.ERROR: Route [login] not defined. {"exception":"[object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [login] not defined. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:467)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(808): Illuminate\\Routing\\UrlGenerator->route()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/app/Http/Middleware/Authenticate.php(15): route()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(96): App\\Http\\Middleware\\Authenticate->redirectTo()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(81): Illuminate\\Auth\\Middleware\\Authenticate->unauthenticated()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(55): Illuminate\\Auth\\Middleware\\Authenticate->authenticate()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate\\Pipeline\\Pipeline->then()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(777): Illuminate\\Routing\\Router->runRouteWithinStack()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(741): Illuminate\\Routing\\Router->runRoute()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(730): Illuminate\\Routing\\Router->dispatchToRoute()
+#11 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\\Routing\\Router->dispatch()
+#12 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#13 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#14 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#15 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle()
+#16 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#17 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#18 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle()
+#19 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#20 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#21 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(86): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#22 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle()
+#23 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#24 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\HandleCors->handle()
+#25 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#26 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\TrustProxies->handle()
+#27 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#28 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then()
+#29 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#30 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/public/index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle()
+#31 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(16): require_once('...')
+#32 {main}
+"} 
+[2023-07-29 01:40:58] local.ERROR: Route [login] not defined. {"exception":"[object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [login] not defined. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:467)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(808): Illuminate\\Routing\\UrlGenerator->route()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/app/Http/Middleware/Authenticate.php(15): route()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(96): App\\Http\\Middleware\\Authenticate->redirectTo()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(81): Illuminate\\Auth\\Middleware\\Authenticate->unauthenticated()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(55): Illuminate\\Auth\\Middleware\\Authenticate->authenticate()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate\\Pipeline\\Pipeline->then()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(777): Illuminate\\Routing\\Router->runRouteWithinStack()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(741): Illuminate\\Routing\\Router->runRoute()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(730): Illuminate\\Routing\\Router->dispatchToRoute()
+#11 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\\Routing\\Router->dispatch()
+#12 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#13 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#14 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#15 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle()
+#16 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#17 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#18 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle()
+#19 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#20 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#21 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(86): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#22 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle()
+#23 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#24 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\HandleCors->handle()
+#25 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#26 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\TrustProxies->handle()
+#27 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#28 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then()
+#29 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#30 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/public/index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle()
+#31 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(16): require_once('...')
+#32 {main}
+"} 
+[2023-07-29 01:56:51] local.ERROR: Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\Routing\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\Routing\Router->__call()
+#2 Command line code(1): Illuminate\Support\Facades\Facade::__callStatic()
+#3 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\\Routing\\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\\Routing\\Router->__call()
+#2 Command line code(1): Illuminate\\Support\\Facades\\Facade::__callStatic()
+#3 {main}
+  thrown at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-29 01:56:58] local.ERROR: Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\Routing\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\Routing\Router->__call()
+#2 Command line code(1): Illuminate\Support\Facades\Facade::__callStatic()
+#3 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught InvalidArgumentException: Attribute [first] does not exist. in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110
+Stack trace:
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/Router.php(1478): Illuminate\\Routing\\RouteRegistrar->attribute()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(353): Illuminate\\Routing\\Router->__call()
+#2 Command line code(1): Illuminate\\Support\\Facades\\Facade::__callStatic()
+#3 {main}
+  thrown at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-sanctum-API-token/vendor/laravel/framework/src/Illuminate/Routing/RouteRegistrar.php:110)
+[stacktrace]
+#0 {main}
+"} 
+[2023-07-29 07:13:12] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 07:13:15] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 07:13:18] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 07:33:24] local.ERROR: Illuminate\Database\Eloquent\Builder::create(): Argument #1 ($attributes) must be of type array, null given, called in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php on line 23 {"userId":1,"exception":"[object] (TypeError(code: 0): Illuminate\\Database\\Eloquent\\Builder::create(): Argument #1 ($attributes) must be of type array, null given, called in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php on line 23 at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php:1003)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php(23): Illuminate\\Database\\Eloquent\\Builder->create()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(2333): Illuminate\\Database\\Eloquent\\Model->forwardCallTo()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(2345): Illuminate\\Database\\Eloquent\\Model->__call()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/app/Http/Controllers/PostController.php(37): Illuminate\\Database\\Eloquent\\Model::__callStatic()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): App\\Http\\Controllers\\PostController->store()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(43): Illuminate\\Routing\\Controller->callAction()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Route.php(260): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Route.php(205): Illuminate\\Routing\\Route->runController()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(799): Illuminate\\Routing\\Route->run()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#11 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#12 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(159): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#13 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(135): Illuminate\\Routing\\Middleware\\ThrottleRequests->handleRequest()
+#14 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(87): Illuminate\\Routing\\Middleware\\ThrottleRequests->handleRequestUsingNamedLimiter()
+#15 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#16 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#17 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#18 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#19 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate\\Pipeline\\Pipeline->then()
+#20 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(777): Illuminate\\Routing\\Router->runRouteWithinStack()
+#21 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(741): Illuminate\\Routing\\Router->runRoute()
+#22 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(730): Illuminate\\Routing\\Router->dispatchToRoute()
+#23 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\\Routing\\Router->dispatch()
+#24 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#25 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#26 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#27 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle()
+#28 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#29 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#30 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle()
+#31 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#32 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#33 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(86): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#34 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle()
+#35 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#36 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\HandleCors->handle()
+#37 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#38 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\TrustProxies->handle()
+#39 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#40 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then()
+#41 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#42 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/public/index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle()
+#43 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(16): require_once('...')
+#44 {main}
+"} 
+[2023-07-29 07:39:11] local.ERROR: Illuminate\Database\Eloquent\Builder::create(): Argument #1 ($attributes) must be of type array, null given, called in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php on line 23 {"userId":1,"exception":"[object] (TypeError(code: 0): Illuminate\\Database\\Eloquent\\Builder::create(): Argument #1 ($attributes) must be of type array, null given, called in /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php on line 23 at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php:1003)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Support/Traits/ForwardsCalls.php(23): Illuminate\\Database\\Eloquent\\Builder->create()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(2333): Illuminate\\Database\\Eloquent\\Model->forwardCallTo()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(2345): Illuminate\\Database\\Eloquent\\Model->__call()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/app/Http/Controllers/PostController.php(37): Illuminate\\Database\\Eloquent\\Model::__callStatic()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Controller.php(54): App\\Http\\Controllers\\PostController->store()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(43): Illuminate\\Routing\\Controller->callAction()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Route.php(260): Illuminate\\Routing\\ControllerDispatcher->dispatch()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Route.php(205): Illuminate\\Routing\\Route->runController()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(799): Illuminate\\Routing\\Route->run()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#11 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle()
+#12 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(159): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#13 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(135): Illuminate\\Routing\\Middleware\\ThrottleRequests->handleRequest()
+#14 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Middleware/ThrottleRequests.php(87): Illuminate\\Routing\\Middleware\\ThrottleRequests->handleRequestUsingNamedLimiter()
+#15 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Routing\\Middleware\\ThrottleRequests->handle()
+#16 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(57): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#17 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Auth\\Middleware\\Authenticate->handle()
+#18 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#19 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate\\Pipeline\\Pipeline->then()
+#20 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(777): Illuminate\\Routing\\Router->runRouteWithinStack()
+#21 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(741): Illuminate\\Routing\\Router->runRoute()
+#22 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Routing/Router.php(730): Illuminate\\Routing\\Router->dispatchToRoute()
+#23 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\\Routing\\Router->dispatch()
+#24 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(141): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}()
+#25 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#26 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#27 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle()
+#28 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#29 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(40): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle()
+#30 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle()
+#31 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#32 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\ValidatePostSize->handle()
+#33 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(86): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#34 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle()
+#35 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#36 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\HandleCors->handle()
+#37 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(39): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#38 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate\\Http\\Middleware\\TrustProxies->handle()
+#39 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(116): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}()
+#40 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate\\Pipeline\\Pipeline->then()
+#41 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter()
+#42 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/public/index.php(52): Illuminate\\Foundation\\Http\\Kernel->handle()
+#43 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(16): require_once('...')
+#44 {main}
+"} 
+[2023-07-29 13:53:29] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 13:53:36] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-29 13:53:40] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-30 00:59:54] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-30 01:00:11] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
+[2023-07-30 01:00:16] local.ERROR: The "--columns" option does not exist. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The \"--columns\" option does not exist. at /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php:223)
+[stacktrace]
+#0 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(150): Symfony\\Component\\Console\\Input\\ArgvInput->addLongOption()
+#1 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(85): Symfony\\Component\\Console\\Input\\ArgvInput->parseLongOption()
+#2 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/ArgvInput.php(74): Symfony\\Component\\Console\\Input\\ArgvInput->parseToken()
+#3 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Input/Input.php(55): Symfony\\Component\\Console\\Input\\ArgvInput->parse()
+#4 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Command/Command.php(285): Symfony\\Component\\Console\\Input\\Input->bind()
+#5 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Console/Command.php(178): Symfony\\Component\\Console\\Command\\Command->run()
+#6 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(1081): Illuminate\\Console\\Command->run()
+#7 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(320): Symfony\\Component\\Console\\Application->doRunCommand()
+#8 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/symfony/console/Application.php(174): Symfony\\Component\\Console\\Application->doRun()
+#9 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run()
+#10 /home/abdmalik1207/Documents/materi-belajar-2/laravel/api/cara-fajar/API-crud/artisan(37): Illuminate\\Foundation\\Console\\Kernel->handle()
+#11 {main}
+"} 
